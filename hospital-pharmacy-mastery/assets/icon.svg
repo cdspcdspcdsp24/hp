@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Hospital Pharmacy Mastery icon</title>
+  <desc id="desc">A medical cross and book mark for an offline hospital pharmacy study app.</desc>
+  <rect width="512" height="512" rx="64" fill="#0f6b8f"/>
+  <rect x="88" y="112" width="336" height="288" rx="20" fill="#ffffff"/>
+  <rect x="226" y="154" width="60" height="156" rx="8" fill="#2f9d73"/>
+  <rect x="178" y="202" width="156" height="60" rx="8" fill="#2f9d73"/>
+  <path d="M142 342h212" stroke="#0f6b8f" stroke-width="24" stroke-linecap="round"/>
+  <path d="M142 382h148" stroke="#0f6b8f" stroke-width="24" stroke-linecap="round"/>
+</svg>

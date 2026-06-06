@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f6b8f">
+  <meta name="description" content="Hospital Pharmacy Mastery is an offline static study platform for the uploaded syllabus topics.">
+  <title>Hospital Pharmacy Mastery</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to lesson</a>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="icon-button" id="menuToggle" type="button" aria-label="Toggle units">Menu</button>
+      <a class="brand" href="#dashboard" aria-label="Hospital Pharmacy Mastery dashboard">
+        <span class="brand-mark">HP</span>
+        <span>
+          <strong>Hospital Pharmacy Mastery</strong>
+          <small>Offline syllabus study</small>
+        </span>
+      </a>
+      <label class="search-box" for="globalSearch">
+        <span>Search</span>
+        <input id="globalSearch" type="search" autocomplete="off" placeholder="Topic, keyword, question">
+      </label>
+      <div class="top-actions" aria-label="Display and audio controls">
+        <select id="voiceSelect" aria-label="Voice"></select>
+        <select id="speedSelect" aria-label="Audio speed">
+          <option value="0.75">0.75x</option>
+          <option value="1" selected>1x</option>
+          <option value="1.25">1.25x</option>
+          <option value="1.5">1.5x</option>
+          <option value="2">2x</option>
+        </select>
+        <button class="icon-button" type="button" data-theme="light" aria-label="Light mode">L</button>
+        <button class="icon-button" type="button" data-theme="dark" aria-label="Dark mode">D</button>
+        <button class="icon-button" type="button" data-theme="contrast" aria-label="High contrast mode">HC</button>
+        <button class="icon-button" type="button" id="textMinus" aria-label="Smaller text">A-</button>
+        <button class="icon-button" type="button" id="textPlus" aria-label="Larger text">A+</button>
+        <button class="icon-button" type="button" id="installApp" aria-label="Install app" hidden>App</button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-head">
+          <h2>Syllabus</h2>
+          <span id="completionBadge">0%</span>
+        </div>
+        <nav id="unitNav" aria-label="Units and topics"></nav>
+        <div class="tool-links" aria-label="Study tools">
+          <button type="button" data-view="dashboard">Dashboard</button>
+          <button type="button" data-view="question-bank">Question Bank</button>
+          <button type="button" data-view="flashcards">Flashcards</button>
+          <button type="button" data-view="glossary">Glossary</button>
+          <button type="button" data-view="planner">Planner</button>
+          <button type="button" data-view="mock-exam">Mock Exam</button>
+          <button type="button" data-view="bookmarks">Bookmarks</button>
+        </div>
+      </aside>
+
+      <main id="main" class="main-content" tabindex="-1">
+        <noscript>This study platform needs JavaScript enabled because all lessons, quizzes, progress, audio, and offline tools run locally in your browser.</noscript>
+      </main>
+
+      <aside class="focus-panel" id="focusPanel" aria-live="polite" aria-label="Selected text explanation">
+        <div class="panel-head">
+          <h2>Focus</h2>
+          <button class="icon-button" id="closeFocus" type="button" aria-label="Close focus panel">X</button>
+        </div>
+        <div id="focusContent">
+          <p>Select any lesson word, sentence, paragraph, keyword, or diagram label.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <div id="readingRuler" class="reading-ruler" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js?v=4" defer></script>
+</body>
+</html>

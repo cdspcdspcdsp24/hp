@@ -1,0 +1,18 @@
+{
+  "name": "Hospital Pharmacy Mastery",
+  "short_name": "HP Mastery",
+  "description": "Offline static Hospital Pharmacy study platform built from the uploaded visible syllabus topics.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6fbfc",
+  "theme_color": "#0f6b8f",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
